@@ -11,7 +11,7 @@ The lamb expression is one of the following:
     
         name ::= {name-character}
     
-    Name is the most elementary expression. It is just a word consisting of any characters except whitespace, backslash ("\"), bang ("!"), parentheses ("(", ")"), single or double quote ("'", """), semicolon (";"), and it must not start with a decimal digit.
+    Name is the most elementary expression. It is just a word consisting of any characters except whitespace, backslash ("\"), bang ("!"), parentheses ("(", ")"), single or double quote (', "), semicolon (";"), and it must not start with a decimal digit.
     
     Name is a term onto itself, and there are two ways in which it is used:
     * It can be [substituted](Substitution) for another term.
